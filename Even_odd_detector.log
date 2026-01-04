@@ -1,0 +1,16 @@
+LTspice 24.1.9 for Windows
+Circuit: C:\Users\user\OneDrive\المستندات\LTspice\Even_odd_detector.net
+Start Time: Sun Sep 28 16:37:01 2025
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 0.713 seconds.
+
+Files loaded:
+C:\Users\user\OneDrive\المستندات\LTspice\Even_odd_detector.net
+C:\Users\user\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\user\AppData\Local\LTspice\lib\cmp\standard.bjt
+
